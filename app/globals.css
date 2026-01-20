@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* No global colors; components decide their own colors */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px; /* Added from your snippet */
+  @apply bg-slate-50;
+}
+
+@layer base {
+  /* Incorporating the margin preferences from your snippet */
+  input, select, button {
+    margin: 5px;
+  }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}

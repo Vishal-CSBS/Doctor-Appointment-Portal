@@ -1,0 +1,5 @@
+- **Multi-Role Access Control:** Secure authentication and dedicated interfaces for three distinct user types: Doctors (to manage schedules), Patients (to book services), and Administrators (to oversee the entire platform).
+- **Dynamic Doctor Profiles & Search:** A searchable directory where patients can filter providers by specialty, hospital affiliation, and geographic location to find the most relevant care.
+- **Real-Time Scheduling & Booking:** A live calendar interface allowing doctors to set availability and patients to instantly book, reschedule, or cancel appointments with automated conflict prevention to ensure no double-bookings.
+- **Automated Patient Communication:** An integrated notification system that triggers instant confirmations and timed reminders via email or SMS to keep both doctors and patients informed of appointment status.
+- **Centralized Admin & Compliance Management:** A comprehensive dashboard for managing user accounts, generating practice analytics, and ensuring all data handling meets healthcare privacy and security standards.
